@@ -1,2 +1,2 @@
-go to [ToDo](wiki/ToDo)
+go to [[ToDo]]
 
