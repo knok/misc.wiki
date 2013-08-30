@@ -1,6 +1,7 @@
 # File::MMagic
 
 * [Source (svn)](http://cvs.namazu.org/Subversion/MMagic/)
+* [CPAN](http://search.cpan.org/~knok/File-MMagic-1.30/MMagic.pm)
 
 ## ToDo
 
