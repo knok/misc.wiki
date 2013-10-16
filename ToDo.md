@@ -5,3 +5,5 @@
 * [PuTTY JP](https://github.com/knok/putty-jp/wiki/PuTTY-JP-variants)
 * [OpenTween](http://sourceforge.jp/users/knok/pf/opentween/wiki/FrontPage)
 * [Debian](http://qa.debian.org/developer.php?login=knok@daionet.gr.jp)
+* KAKASI re-implement
+* OpenTween SOCKS対応
