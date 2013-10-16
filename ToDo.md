@@ -7,3 +7,4 @@
 * [Debian](http://qa.debian.org/developer.php?login=knok@daionet.gr.jp)
 * KAKASI re-implement
 * OpenTween SOCKS対応
+* [CoboCha](https://code.google.com/p/cabocha/) package
