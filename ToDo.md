@@ -9,3 +9,4 @@
 * OpenTween SOCKS対応
 * [CoboCha](https://code.google.com/p/cabocha/) package
 * [Kobo Touch Hack](Kobo)
+* LanguageTool
