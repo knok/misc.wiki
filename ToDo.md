@@ -10,3 +10,4 @@
 * [CoboCha](https://code.google.com/p/cabocha/) package
 * [Kobo Touch Hack](Kobo)
 * LanguageTool
+ * [LanguageTool使い方メモ](http://openlab.ring.gr.jp/doc-ja/cgi-bin/fswiki/wiki.cgi?page=LanguageTool%BB%C8%A4%A4%CA%FD%A5%E1%A5%E2)
