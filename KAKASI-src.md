@@ -12,3 +12,12 @@
 
 * http://cvs.namazu.org/Development/kakasi/ChangeLog?r1=1.67&r2=1.68
 * http://cvs.namazu.org/Development/kakasi/src/kanjiio.c?r1=1.7&r2=1.8
+
+* 挙動の鍵を握る変数 separator_out
+  * 初期値は0
+  * セパレータ文字を出力すると1が代入される
+  * 出力文字が空白でない場合セパレータ文字を出力し、separator_outに1が代入される
+  * 2の時の挙動について
+    * terminate_doneの値によって変化
+
+
