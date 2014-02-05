@@ -9,3 +9,6 @@
        * src/{kakasi.c,kakasi.h,kanjiio.c}: Newly added -S option
        for mutable separator (with -w or -s option).
 ```
+
+* http://cvs.namazu.org/Development/kakasi/ChangeLog?r1=1.67&r2=1.68
+* http://cvs.namazu.org/Development/kakasi/src/kanjiio.c?r1=1.7&r2=1.8
