@@ -10,3 +10,10 @@ http://openlab.ring.gr.jp/doc-ja/cgi-bin/fswiki/wiki.cgi?page=LanguageTool%BB%C8
 
 * grammer.xmlの充実
 * grammerで対応しきれないケースのJava code作成
+
+## 候補
+
+* 優位差 -> 有意差
+* 確立分布 -> 確率分布
+* 機会学習 -> 機械学習
+
